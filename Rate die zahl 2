@@ -1,0 +1,16 @@
+import random
+
+secret = random.randint(1, 100)
+guess = 0
+attempts = 0
+
+while guess != secret:
+    guess = int(input("Rate die zahl von 1 bis 100: "))
+    attempts = attempts + 1
+    if guess < secret:
+        print("Mehr!")
+    elif guess > secret:
+        print("Weniger!")
+
+print("Du hast es erraten!") 
+print("Du hast es in", attempts, "erraten")
